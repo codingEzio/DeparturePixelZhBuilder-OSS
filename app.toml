@@ -1,0 +1,17 @@
+id = "departurepixelzhbuilder"
+name = "X-DeparturePixelZhBuilder"
+kind = "lib"
+status = "active"
+managed = true
+exempt = false
+autostart = false
+data_paths = ["./Local"]
+config_paths = ["./pyproject.toml", "./public-source.json"]
+git_policy = "private"
+
+[backup]
+"policy" = "preserve in place"
+
+[package]
+"profile" = "tree"
+"inputs" = ["pyproject.toml", "src", "LICENSE-MIT"]
